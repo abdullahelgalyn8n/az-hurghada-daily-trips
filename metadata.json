@@ -1,0 +1,6 @@
+{
+  "name": "Inter Gulf Travel — Hurghada Daily Trips",
+  "description": "Premier Egyptian travel agency established in 1997 offering Red Sea snorkeling, Sahara desert safaris, Luxor & Cairo historical tours, and island escapes from Hurghada.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
