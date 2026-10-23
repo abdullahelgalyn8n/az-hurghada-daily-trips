@@ -123,30 +123,8 @@ export default function Navbar() {
 
       {/* Secondary Route & Currency Toolbar below header */}
       <div className="bg-slate-100 border-b border-slate-200 text-xs">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-1.5 flex items-center justify-between gap-4">
-          <div className="flex items-center gap-2 text-slate-700 overflow-hidden">
-            <span className="font-semibold text-[#0F2342] whitespace-nowrap">Direct Page Link:</span>
-            <code className="font-mono text-[11px] text-slate-800 bg-white px-2 py-0.5 rounded border border-slate-300 truncate">
-              hurghadadailytrips.com{location.pathname}{location.search}
-            </code>
-            <button
-              type="button"
-              onClick={handleCopyPageLink}
-              className="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-white hover:bg-slate-50 text-slate-800 font-semibold border border-slate-300 transition-colors cursor-pointer whitespace-nowrap shrink-0"
-            >
-              {copiedLink ? (
-                <>
-                  <Check className="w-3 h-3 text-emerald-700" />
-                  <span className="text-emerald-800">Copied</span>
-                </>
-              ) : (
-                <>
-                  <Link2 className="w-3 h-3 text-[#B45309]" />
-                  <span>Copy Link</span>
-                </>
-              )}
-            </button>
-          </div>
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-1.5 flex items-center justify-end gap-4">
+
 
           <div className="flex items-center gap-2.5 shrink-0">
             {bookings.length > 0 && (
